@@ -1,0 +1,23 @@
+Day 2 – Python Data Analysis
+
+Tasks Completed
+
+Created Developer Activity Dataset using Python.
+Used Pandas and NumPy.
+Generated 100 sample developer records.
+Saved dataset as developer_activity.csv.
+Checked dataset shape and column names.
+Checked missing values and duplicate records.
+Performed basic data analysis.
+Analyzed task distribution and cognitive load.
+Calculated average focus minutes and interruptions.
+
+Tools Used
+
+Python
+Pandas
+NumPy
+Jupyter Notebook
+
+Status: Day 2 Completed ✅
+
