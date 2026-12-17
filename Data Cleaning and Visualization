@@ -1,0 +1,20 @@
+# Day 3 - Data Cleaning and Visualization
+
+## Topics Covered
+- Loading CSV Dataset using Pandas
+- Checking Dataset Information
+- Handling Missing Values
+- Removing Duplicate Records
+- Data Visualization using Matplotlib
+- Creating Bar Charts
+
+## Tools Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+
+## Learning Outcome
+Learned how to clean datasets and visualize developer activity using Python.
+
+Day 3 Completed Successfully.
