@@ -1,0 +1,37 @@
+# Day 11 - Exploratory Data Analysis (EDA)
+
+## Project: CogniStream
+
+### Tasks Completed
+- Dataset Loading
+- Dataset Information
+- Missing Values Analysis
+- Duplicate Records Detection
+- Descriptive Statistics
+- Outlier Detection using IQR
+- Correlation Analysis
+- Correlation Heatmap
+- Histogram Visualization
+- Boxplot Visualization
+- EDA Summary
+
+### Tools Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+
+### Learning Outcomes
+- Learned exploratory data analysis.
+- Identified missing and duplicate values.
+- Understood descriptive statistics.
+- Detected outliers using IQR.
+- Analyzed numerical correlations.
+- Created data visualizations.
+
+### Conclusion
+Completed Day 11 of the CogniStream
+project with exploratory data analysis
+and data visualization.
